@@ -162,7 +162,7 @@
       <p class="section-subtitle">EDUCATION</p>
       <h2>Bachelor of Engineering</h2>
       <p>Bannari Amman Institute of Technology · Sathyamangalam</p>
-      <p>Graduated 2024 <span class="education-score">CGPA 7.61 / 10</span></p>
+      <p>Graduated 2024 </p>
     </div>
   </section>
 
@@ -170,10 +170,14 @@
   <section id="contact" class="contact-section">
     <div class="container">
       <h2 class="section-title">Get In Touch</h2>
-      <form class="contact-form">
-        <input type="text" placeholder="Your Name" required />
-        <input type="email" placeholder="Your Email" required />
-        <textarea rows="5" placeholder="Your Message" required></textarea>
+      <form class="contact-form" action="https://formsubmit.co/vkarthick459@gmail.com" method="POST">
+        <input type="text" name="name" placeholder="Your Name" autocomplete="name" required />
+        <input type="email" name="email" placeholder="Your Email" autocomplete="email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_subject" value="New message from your portfolio" />
+        <input type="hidden" name="_template" value="table" />
         <button type="submit" class="btn primary">Send Message</button>
       </form>
     </div>

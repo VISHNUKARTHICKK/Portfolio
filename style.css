@@ -136,6 +136,7 @@ span{
   padding: 12px; border-radius: 8px; border: none;
   font-size: 16px;
 }
+.form-honeypot { display: none !important; }
 
 /* Footer */
 .footer { background: #1e293b; padding: 30px; text-align: center; }
